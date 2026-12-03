@@ -10,12 +10,12 @@
 
 ## 살균 *A. muciniphila* 포스트바이오틱 임상 결과
 
-**RCT 1**: 60세 이상 100명, 12주, 이중맹검
-- 하지 신근 **최대 토크(peak torque) 유의 개선** (p=0.0103)
-- **Follistatin 유의 상승** (p=0.0063) — myostatin 자연 억제자
-- IGF-1 증가, prealbumin 증가, myostatin 감소
+**RCT 1 — HB05P 근력** (Kang et al. 2024, *Nutrients* 16:4037, [[Jay's Knowledge Base/raw/102-kang-2024-pasteurized-akkermansia-muciniphila-hb05-hb05p-imp\|raw/102-kang-2024-pasteurized-akkermansia-muciniphila-hb05-hb05p-imp]]): 60세 이상 100명, HB05P 1.0×10¹⁰ cells/일, 12주, 이중맹검 위약대조 (효능은 PP 92명 분석)
+- **왼쪽** 하지 신근 **최대 토크(peak torque) 군간 유의** (p=0.0103), TQ/BW (p=0.0052) — ⚠️ 오른쪽 다리 신근·굴근과 **악력은 군간 차이 없음**
+- **Follistatin 군간 차이** (p=0.0063) — myostatin 자연 억제자. ⚠️ 원문상 HB05P군 내 변화는 유의하지 않고(p=0.37) 차이는 **위약군 감소**(p=0.0039)에서 비롯
+- ⚠️ myostatin은 군간 차이 없음(p=0.31). 기존 기재된 「IGF-1·prealbumin 증가」는 **본 논문 원문에 없음 — 출처 확인 필요**
 
-**RCT 2**: 80명, 근력 유의 증가 (p=0.007~0.008)
+**RCT 2**: 80명, 근력 유의 증가 (p=0.007~0.008) — ⚠️ 출처 미기재, vault 내 원문으로 확인 불가 (확인 필요)
 
 **RCT 3 — 체중 감량 유지** (Mount et al. 2026, *Nature Medicine*, [[Jay's Knowledge Base/raw/518-mount-2026-pasteurized-akkermansia-muciniphila-muct-for-weight\|raw/518-mount-2026-pasteurized-akkermansia-muciniphila-muct-for-weight]]): 과체중·비만 성인 90명. 8주 저열량식으로 ≥8% 감량 후 24주 건강 자율식(ad libitum) + 살균 *A. muciniphila* MucT 또는 위약 매일 보충 (이중맹검). 1차 평가변수 = 유지기 체중 변화
 - **체중 재증가 억제**: MucT 1.2 ± 0.7 kg vs 위약 3.2 ± 0.4 kg (P=0.012)

@@ -196,7 +196,7 @@ GBA1 유전자 변이는 PD의 가장 흔한 위험인자(최대 30배)이지만
 
 ### 장내 마이크로바이옴과 미토콘드리아 기능 — 모니터링 (Han 2026, *Gut Microbes*)
 
-장내 마이크로바이옴과 숙주 **미토콘드리아 기능(mitochondrial function)**의 상호작용을 대사(metabolism)·면역(immunity)·질병 전반에 걸쳐 다룬 종설이 발표됐다 ([[Jay's Knowledge Base/raw/581-han-2026-the-gut-microbiome-and-mitochondrial-function-in\|Han et al., 2026, *Gut Microbes*]]). 현재 **서지 정보만 확보된 상태(초록 미확보)**이므로 구체적 기전·결론은 미확정이며, 본문 확인 후 보강 필요. 주제상 [[Jay's Knowledge Base/wiki/gut-muscle-axis\|gut-muscle-axis]](근육 미토콘드리아 기능)와 [[Jay's Knowledge Base/wiki/short-chain-fatty-acids\|short-chain-fatty-acids]](미토콘드리아 기질로서의 SCFA)에 잠재적으로 연관될 수 있어 모니터링 대상으로 등록한다.
+장내 마이크로바이옴과 숙주 **미토콘드리아 기능(mitochondrial function)**의 상호작용을 대사(metabolism)·면역(immunity)·질병 전반에 걸쳐 다룬 종설이 발표됐다 ([[Jay's Knowledge Base/raw/581-han-2026-the-gut-microbiome-and-mitochondrial-function-in\|Han et al., 2026, *Gut Microbes*]]). **원문 확인(2026-11-26)**: 같은 미생물 조성이 개인·맥락마다 다르고 지연된 표현형을 낳는 이유를, 미생물 대사산물·면역 활성이 만드는 대사·산화환원 환경 속에서 **숙주 세포가 반복 스트레스 후 미토콘드리아 기능(막전위·산화환원 균형·에너지 생산)을 회복하는 능력(recovery capacity)**으로 설명하는 **개념적·검증 가능한 가설(perspective) 종설**이다 — 회복 불완전이 누적되면 기저 활성은 유지돼도 기능 예비력이 줄어 질병 취약성이 커진다는 주장으로, 새 실험 데이터는 없다. 주제상 [[Jay's Knowledge Base/wiki/gut-muscle-axis\|gut-muscle-axis]](근육 미토콘드리아 기능)와 [[Jay's Knowledge Base/wiki/short-chain-fatty-acids\|short-chain-fatty-acids]](미토콘드리아 기질로서의 SCFA)에 잠재적으로 연관될 수 있어 모니터링 대상으로 등록한다.
 
 ### 장–췌장 축과 만성 췌장염 — 미생물–내인성 GLP-1 상호작용 (Fan, *Microbiological Research*)
 
@@ -229,6 +229,23 @@ Fan, Chen, Li et al. (*Microbiological Research*, DOI 10.1016/j.micres.2026.1287
 - **⚠️ 전임상·마우스 한정**: 인체 근거는 없고, 식이 GA 섭취량·장내 β-galactosidase 활성의 개인 간 변이는 다루어지지 않았다. **살균형·포스트바이오틱은 평가되지 않았다**.
 - **개발 관점**: 「미생물 **효소 활성**을 기능 지표로 삼는다」는 발상은 균종 존재비 중심 바이오마커의 대안이 될 수 있어, [[Jay's Knowledge Base/wiki/microbiome-analysis-technologies\|microbiome-analysis-technologies]]·[[Jay's Knowledge Base/wiki/probiotics-prebiotics-postbiotics\|probiotics-prebiotics-postbiotics]]와 연결된다. 다만 현 단계에서 HB 파이프라인의 적응증 근거로 쓰기에는 층위가 멀다.
 
+### 같은 도시, 다른 민족 — 싱가포르 다민족 아시아인의 장내 마이크로바이옴과 식이 (Zhou 2026, *Gut Microbes*, 원문 확인)
+
+물리적 생활환경을 공유하는 아시아 3개 민족에서 **민족–식이–미생물** 관계를 규명한 단면 연구다(Zhou, Shen, Mina et al., 2026, DOI 10.1080/19490976.2026.2760062, [[Jay's Knowledge Base/raw/688-zhou-2026-gut-microbiome-patterns-in-a-multi-ethnic-asian\|raw/688-zhou-2026-gut-microbiome-patterns-in-a-multi-ethnic-asian]]).
+
+- **설계**: HELIOS 코호트의 중국계·인도계·말레이계 **861명**을 **샷건 메타지노믹스**로 분석했다. 검증에는 말레이시아 독립 코호트 2개(**n=544**, 16S rRNA, 속 수준)와 미국 코호트(**n=210**)를 썼다. 추가로 INFOGEST 2.0 체외 소화와 분변 유래 in vitro 군집(SIC) 배양 실험을 했다.
+- **민족별 패턴 (식이와 연동)**:
+  - **인도계**: 이들리·도사이(thosai) 등 전통 곡물 주식과 연관된 ***Bifidobacterium* 다종 증가**(예: *B. angulatum*–이들리/도사이 r=0.133)
+  - **말레이계**: 코코넛·쌀 요리와 연관된 **Ruminococcaceae 증가**
+  - **중국계**: 해산물·육류 위주 식이와 연관된 ***Bacteroides* 증가**
+  - 말레이시아·미국 코호트에서도 속 수준의 *Bifidobacterium* 패턴이 **같은 방향**으로 재현되었다.
+- **체외 검증**: 소화시킨 도사이를 넣자 *Bifidobacterium*이 **최대 약 70배** 증가했다(*B. longum*·*B. breve*·*B. adolescentis*·*B. bifidum*, q<0.01). 단, **공여자가 4명뿐**이었고 증가 폭이 공여자마다 달랐다.
+- **효과 크기는 작다**: 민족이 설명하는 군집 변이는 **R² ≈ 0.010**(Bray–Curtis PERMANOVA, p<0.001)이다. 식이까지 보정하면 민족의 marginal R²는 **0.0036**으로, 연령(0.0037)·BMI(0.0033)·성별(0.0025)과 비슷하다. 민족 **내** 개인 간 비유사도(0.721)는 민족 **간** 비유사도(0.753)와 거의 같았다.
+- **CRC 미생물 위험점수 — 사용한 시그니처에 따라 결과가 달라진다**: 50종 시그니처로는 중국계 > 말레이계 > 인도계의 유의한 경사가 나타났다(보정 후 p<0.001). 이는 싱가포르의 민족별 CRC 발생률 순서와 일치한다. 그러나 독립 **29종 시그니처**로는 방향만 같고 **보정 후 유의하지 않았다(p=0.592)**. 저자들은 이 점수를 「개인·인구 CRC 위험 추정치가 아닌 탐색적 지수」로 규정하고, **미생물 질병 시그니처의 인구 간 이전성(transferability)에 한계**가 있다고 명시했다.
+- **⚠️ 저자가 밝힌 한계**: 단면 연구라 민족 차이를 **인과 효과로 해석하면 안 된다**. 말레이계 표본이 작다. 최근 항생제·프로바이오틱 사용과 대장내시경을 제외 기준으로 쓰지 않았다. 식이는 자가보고에 따른 측정 오차가 있다. 이해상충은 없으며, 연구비는 싱가포르 NMRC 등에서 나왔다.
+
+💡 **헬스바이옴 관점 (본 문서의 해석)**: ① **아시아인 참조 데이터**로서의 가치가 있다. 다만 **한국인은 포함되지 않았으므로** 국내 인구에 그대로 외삽해서는 안 된다. ② CRC 시그니처의 모델 의존성은 [[Jay's Knowledge Base/wiki/microbiome-cancer-immunotherapy\|microbiome-cancer-immunotherapy]] 등 **CRC 적응증에서 미생물 바이오마커로 대상자를 선별하거나 층화하는 전략**을 세울 때 주의할 점이다. 외부 코호트에서 개발된 시그니처는 **대상 인구에서 재검증이 필요하다.** ③ 식이가 *Bifidobacterium* 같은 특정 균속을 크게 바꾼다는 점은, 프로바이오틱 임상에서 **기저 식이를 수집·보정하거나 층화해야 할** 근거가 된다.
+
 ## 출처
 
 - [[Jay's Knowledge Base/raw/01-microbiome-health-disease-overview\|raw/01-microbiome-health-disease-overview]]
@@ -238,7 +255,7 @@ Fan, Chen, Li et al. (*Microbiological Research*, DOI 10.1016/j.micres.2026.1287
 - [[Jay's Knowledge Base/raw/516-menozzi-2026-microbiome-signature-of-parkinsons-disease-in-healthy\|raw/516-menozzi-2026-microbiome-signature-of-parkinsons-disease-in-healthy]]
 - [[Jay's Knowledge Base/raw/557-oliver-2026-gut-derived-bacterial-extracellular-vesicles-the\|raw/557-oliver-2026-gut-derived-bacterial-extracellular-vesicles-the]] — 장 유래 세균 세포외소포(BEV)가 "미생물 암흑물질"로서 장벽을 넘어 숙주 염증·심혈관대사 질환에 기여 (*Gut Microbes* 2026)
 - [[Jay's Knowledge Base/raw/541-zeng-2026-temporal-variations-of-the-gut-microbiome-in-human\|raw/541-zeng-2026-temporal-variations-of-the-gut-microbiome-in-human]] — 인간 장내 마이크로바이옴의 시간 변동 종설 (*The Lancet Microbe* 2026): 단일 시점 sampling의 한계, 종단 설계의 필요성, prodromal·중재 효능 평가의 baseline 안정성 가정 재고
-- [[Jay's Knowledge Base/raw/581-han-2026-the-gut-microbiome-and-mitochondrial-function-in\|raw/581-han-2026-the-gut-microbiome-and-mitochondrial-function-in]] — 장내 마이크로바이옴과 미토콘드리아 기능의 대사·면역·질병 종설 (*Gut Microbes* 2026); 서지 정보만 확보(초록 미확보), 본문 확인 후 보강 필요
+- [[Jay's Knowledge Base/raw/581-han-2026-the-gut-microbiome-and-mitochondrial-function-in\|raw/581-han-2026-the-gut-microbiome-and-mitochondrial-function-in]] — 장내 마이크로바이옴과 미토콘드리아 기능의 대사·면역·질병 종설 (*Gut Microbes* 2026); 원문 확인 — 미토콘드리아 「회복 능력」을 미생물 연관 표현형 변이의 결정요인으로 제안하는 개념적 가설 종설(실험 데이터 없음)
 - [[Jay's Knowledge Base/raw/612-jiang-2026-a-dataset-of-rna-seq-and-proteomic-profiling-of\|raw/612-jiang-2026-a-dataset-of-rna-seq-and-proteomic-profiling-of]] — DSS 유발 대장염 마우스에 *A. muciniphila* 투여 후 비장 CD4⁺ T세포의 RNA-seq + 정량 프로테오믹스 **공개 멀티오믹스 데이터셋** (*Scientific Data* 2026); 1차 연구가 아닌 데이터 기술 논문
 - [[Jay's Knowledge Base/raw/620-sebo-2026-metformin-inhibits-mitochondrial-complex-i-in\|raw/620-sebo-2026-metformin-inhibits-mitochondrial-complex-i-in]] — 메트포르민의 혈당 조절이 **장 상피 특이적 미토콘드리아 complex I 억제**에 기인(시트룰린 합성 억제·GDF15 상승·장의 glucose sink 전환·락테이트/lactoyl-phenylalanine); 효능은 반복 볼루스 노출에 의존하며 phenformin·berberine도 동일 기전 공유 (*Nature Metabolism* 2026)
 - [[Jay's Knowledge Base/raw/621-sinha-2026-maternal-influences-on-infant-gut-microbiome-and-health\|raw/621-sinha-2026-maternal-influences-on-infant-gut-microbiome-and-health]] — Lifelines NEXT 출생코호트 714 모–영아 쌍·종단 분변 4,526샘플 메타지놈 + 474개 임상·노출 변수 + 모유·질 초심층 시퀀싱: 모체 장내균총은 임신·산후 중 미미한 변화만, **모체 장이 영아 균주의 주 저수지**(질·모유는 간헐적), 균주 공유는 시간 의존적·모체 종 존재비 의존적, 모체 균총이 **영아 습진 예측인자**, 분만·수유방식이 영아 균총을 주로 결정 (*Nature* 2026)
@@ -249,3 +266,5 @@ Fan, Chen, Li et al. (*Microbiological Research*, DOI 10.1016/j.micres.2026.1287
 - [[Jay's Knowledge Base/raw/95-ludington-2024-the-importance-of-host-physical-niches-for-th\|raw/95-ludington-2024-the-importance-of-host-physical-niches-for-th]] — 군집 안정성의 숙주 물리적 niche 결정 요인
 - [[Jay's Knowledge Base/raw/595-shin-2021-ageing-and-rejuvenation-models-reveal-changes-in-key\|raw/595-shin-2021-ageing-and-rejuvenation-models-reveal-changes-in-key]] — 노화·회춘 모델(co-housing·혈청 주입·parabiosis)에서 ***Akkermansia*(9.2%→0.4%)*** ·*Parabacteroides*·*Oscillospira*와 buk 부티르산 경로를 건강 노화의 핵심으로 동정, *Amuc_1100* 유전자 풍부도도 young 우세; 경구 *A. muciniphila* 36주 투여가 **수명은 연장 못 했으나 frailty·악력·골격근량·인지 개선**(*Microbiome* 2021, PMC8672520)
 - [[Jay's Knowledge Base/raw/596-shin-2022-comprehensive-16s-rrna-and-metagenomic-data-from-the\|raw/596-shin-2022-comprehensive-16s-rrna-and-metagenomic-data-from-the]] — 노화·회춘 마우스 모델(co-housing·혈청 주입·parabiosis·경구 *A. muciniphila*) 결장 시료의 16S rRNA(107건)+샷건 메타게놈(109건) 공개 데이터셋 (*Scientific Data* 2022)
+- [[Jay's Knowledge Base/raw/688-zhou-2026-gut-microbiome-patterns-in-a-multi-ethnic-asian\|raw/688-zhou-2026-gut-microbiome-patterns-in-a-multi-ethnic-asian]] — **싱가포르 HELIOS 다민족(중국·인도·말레이계) 861명 샷건 메타지놈** + 말레이시아(n=544)·미국(n=210) 검증 + INFOGEST/SIC 체외 배양 (*Gut Microbes* 2026, DOI 10.1080/19490976.2026.2760062): 인도계 *Bifidobacterium*–이들리/도사이, 말레이계 Ruminococcaceae, 중국계 *Bacteroides*; 민족 R²≈0.010; CRC 위험점수는 시그니처 의존(50종 유의, 29종 비유의) — **원문 확인**
+- [[Jay's Knowledge Base/raw/683-dadwal-2026-microbiome-based-therapeutic-strategies-for\|raw/683-dadwal-2026-microbiome-based-therapeutic-strategies-for]] — 장–간 축 기반 간세포암(HCC) 마이크로바이옴 치료 전략 서술적 종설 (Dadwal et al., *Gut Microbes* 2026, DOI 10.1080/19490976.2026.2765063). 다루는 내용: 장벽 붕괴와 LPS의 간 전위에 따른 간 미세환경 재편, 프로바이오틱·FMT·**공학 세균을 이용한 종양 미세환경 내 약물 전달(programmable·nano-enabled 미생물 시스템)**, ICI 투여 중 조기 항생제 노출이 PFS·OS를 떨어뜨린다는 임상 관찰. 종설은 「고섬유 식이 + 프로/프리바이오틱 RCT(NCT07143955)에서 생존이 연장되었다」고 인용하지만, **1차 문헌은 본 위키에서 확인하지 않았다** — **원문 확인 (종설)**

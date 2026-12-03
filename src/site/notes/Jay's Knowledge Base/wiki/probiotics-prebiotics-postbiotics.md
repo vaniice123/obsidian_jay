@@ -88,7 +88,7 @@ ISAPP 합의 정의("숙주에 건강 이점을 부여하는 비활성 미생물
 - **전임상 기원 (Plovier 2017, *Nature Medicine*, [[Jay's Knowledge Base/raw/524-plovier-2017-a-purified-membrane-protein-from-akkermansia\|raw/524-plovier-2017-a-purified-membrane-protein-from-akkermansia]])**: 정제 Amuc_1100 또는 **살균 균체**가 비만·당뇨 마우스 대사를 개선하고 살균이 효과를 오히려 증대 → postbiotic 「살균 ≥ 생균」 패러다임의 foundational 근거
 - 2019 Depommier RCT: 살균형이 생균과 **동등 이상** 효능 (인슐린 감수성)
 - 살균 *A. muciniphila* 기반 포스트바이오틱 원료가 FDA NDI 인정(2024~), 한국 식약처 근력 유지 기능성 인정(2025) 획득
-  - 12주 RCT에서 follistatin 상승(p=0.0063), 하지 근력 개선(p=0.0103)
+  - 12주 HB05P RCT(Kang 2024)에서 follistatin 군간 차이(p=0.0063; HB05P군 내 상승은 비유의·위약군 감소가 주도), 왼쪽 하지 신근 근력 개선(p=0.0103; 오른쪽·악력은 차이 없음)
 - 포스트바이오틱 형태의 장점이 극대화: 실온 안정, 산소 무관, 면역저하자 안전, 다양한 제형 가능
 - **정량 QC**: EFSA는 2021년 살균 *A. muciniphila* MucT를 novel food로 인증했으며, 상업 배치의 표준화를 위해 절대균수 측정법이 필수. Arioli (2025)는 flow cytometry 기반 프로토콜을 최적화하여 현미경 계수 대비 낮은 CV(12.3~24.1%)로 고밀도 배치의 mass balance 검증에 성공. 6개 실험실 ring test에서 재현성을 확인하여 다른 포스트바이오틱 원료의 품질 규격 설정에도 이식 가능. 상세는 [[Jay's Knowledge Base/wiki/bioprocess-engineering\|bioprocess-engineering]] 참조
 - **EFSA 사용 확장 (2025)**: NDA Panel은 살균 *A. muciniphila* novel food를 식이보충제·FSMP로 **12~18세 청소년**까지 사용 확장 안전성 인정. 일일 최대 용량 12~<14세 2.1×10¹⁰ cells, 14~<18세 3.0×10¹⁰ cells. 임산부·수유부 안전성은 미입증 → 청소년 비만·근육 발달 등 새로운 카테고리 진입 신호 ([[Jay's Knowledge Base/raw/508-efsa-panel-on-nutrition,-novel-foods-and-food-allergens-(nda)-2025-safety-of-an-extension-of-use-of-pasteurised\|EFSA 2025]], [[Jay's Knowledge Base/wiki/lbp-regulatory-cmc\|lbp-regulatory-cmc]] 참조)

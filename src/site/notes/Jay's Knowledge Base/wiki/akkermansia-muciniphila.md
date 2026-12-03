@@ -4,7 +4,7 @@
 
 # Akkermansia muciniphila
 
-*Akkermansia muciniphila*는 장 점막층(mucin layer)에 서식하는 그람음성 혐기성 세균으로, 건강한 성인 장내 미생물의 **1~4%**를 차지하며 장 장벽 기능, 대사 조절, 면역 항상성에 핵심적 역할을 한다. 살균(pasteurized) 형태의 포스트바이오틱이 살아있는 균주와 동등하거나 더 우수한 효능을 보이는 것이 2019년 proof-of-concept RCT에서 확인되었고, **2026년 *Nature Medicine* RCT(n=90)에서 체중 감량 후 유지(weight-loss maintenance)에서 위약 대비 체중 재증가 억제 효과가 확인**되었으며, 현재 NGP(Next Generation Probiotics) 및 GLP-1 companion 서플리먼트로서 상업적·임상적 가치가 급부상하고 있다.
+*Akkermansia muciniphila*는 장 점막층(mucin layer)에 서식하는 그람음성 혐기성 세균으로, 건강한 성인 장내 미생물의 **1~4%**를 차지하며 장 장벽 기능, 대사 조절, 면역 항상성에 핵심적 역할을 한다. 살균(pasteurized) 형태의 포스트바이오틱이 살아있는 균주와 동등하거나 더 우수한 효능을 보일 가능성이 2019년 탐색적 파일럿 RCT(완료 32명)에서 제시되었고, **2026년 *Nature Medicine* RCT(n=90)에서 체중 감량 후 유지(weight-loss maintenance)에서 위약 대비 체중 재증가 억제 효과가 확인**되었으며, 현재 NGP(Next Generation Probiotics) 및 GLP-1 companion 서플리먼트로서 상업적·임상적 가치가 급부상하고 있다.
 
 > 📑 이 주제는 분량이 커 **허브 + 5개 세부(spoke) 문서**로 구성된다. 본 허브 문서는 정의·분류학·핵심 활성 성분(Amuc_1100)·작용 기전 요약과 **전체 출처(master bibliography)**를 유지하며, 세부 내용은 아래 [세부 주제 문서](#세부-주제-문서-spokes)로 분리되어 있다.
 
@@ -17,7 +17,7 @@
 - 점액을 주 탄소·질소원으로 이용 (DNA G+C 47.6 mol%)
 - N-acetylglucosamine(GlcNAc)·N-acetylgalactosamine·glucose 등 제한된 당만 이용 가능하며, 단백질원이 있을 때만 성장 (mucin 대비 성장 속도·최종 밀도 낮음) → **점막 niche 적응**의 생리적 기반 (cf. [[Jay's Knowledge Base/wiki/bioprocess-engineering\|배지 설계]])
 - 16S rRNA 서열이 미배양 대장 세균 3종과 99% 유사 → 인간 장내 우점 공생균임을 시사
-- 대장 뮤신의 **황산화(sulfation) 장벽**을 넘는 탄수화물 설파타아제(carbohydrate sulfatase) **Amuc1755·Amuc0953**의 희귀한 적응(신규 뮤신 결합 도메인, GlcNAc은 periplasm·Gal은 세포외+periplasm의 구획화된 탈황산화)이 대장 뮤신 단일 탄소원 성장의 효소학적 기반으로 보고됨 (Dey et al., 2026, *Nature Microbiology*) → 상세 [[Jay's Knowledge Base/wiki/akkermansia-mechanisms\|akkermansia-mechanisms]]
+- 대장 뮤신의 **황산화(sulfation) 장벽**을 넘는 탄수화물 설파타아제(carbohydrate sulfatase) **Amuc1755·Amuc0953**의 희귀한 적응(신규 뮤신 결합 도메인, GlcNAc은 periplasm·Gal은 세포외+periplasm의 구획화된 탈황산화)이 대장 뮤신 단일 탄소원 성장의 효소학적 기반으로 보고됨 (Dey et al., 2026, *Nature Microbiology*). 단, 설파타아제 트랜스포존 변이주 8종 대부분은 뮤신 기질에서 야생형과 성장 차이가 없어(예외: amuc0490-491·amuc1182) **효소 간 기능 중복** 가능성이 시사됨 → 상세 [[Jay's Knowledge Base/wiki/akkermansia-mechanisms\|akkermansia-mechanisms]]
 
 > *Akkermansia* 속의 종 분화("beyond muciniphila", *A. massiliensis* sp. nov. 등)와 균주 다양성·게놈 안정성·배양 생리는 → [[Jay's Knowledge Base/wiki/akkermansia-strain-landscape\|akkermansia-strain-landscape]] 참조.
 
@@ -25,12 +25,12 @@
 
 ## 핵심 활성 성분: Amuc_1100
 
-- *A. muciniphila*의 가장 풍부한 외막 단백질(outer membrane protein)
-- 녹는점 70°C → **살균(pasteurization) 후에도 구조·기능 보존**
+- *A. muciniphila*의 **가장 풍부한 막 단백질 중 하나**(32 kDa, Type IV pili 유전자 클러스터 산물; Plovier 2017)
+- 열변성 온도(Tm) 약 70°C = 살균 적용 온도 → **살균(pasteurization) 후에도 구조·기능 보존**
 - **TLR2 신호 활성화** → 장 장벽 강화, 염증 조절
 - **PI3K/Akt 경로 활성화** → 인슐린 감수성, 근단백 합성 촉진
-- **전임상 기원 (Plovier et al., 2017, *Nature Medicine*, [[Jay's Knowledge Base/raw/524-plovier-2017-a-purified-membrane-protein-from-akkermansia\|raw/524-plovier-2017-a-purified-membrane-protein-from-akkermansia]])**: 정제 Amuc_1100 단독 또는 **살균(pasteurized) 균체**가 비만·당뇨 마우스에서 대사를 개선하며, 특히 *A. muciniphila*의 **살균이 생균 대비 대사 개선 효과를 오히려 증대**시킴을 입증 — 「살균 ≥ 생균」 패러다임과 Amuc_1100 활성 성분 가설의 foundational 근거
-- 2019 Depommier RCT: 살균 *A. muciniphila*가 생균과 **동등 이상**의 인슐린 감수성 개선 (Plovier 2017 전임상 → 인체 proof-of-concept으로 연결)
+- **전임상 기원 (Plovier et al., 2017, *Nature Medicine*, [[Jay's Knowledge Base/raw/524-plovier-2017-a-purified-membrane-protein-from-akkermansia\|raw/524-plovier-2017-a-purified-membrane-protein-from-akkermansia]])**: 정제 Amuc_1100 단독 또는 **살균(pasteurized) 균체**가 비만·당뇨 마우스(고지방식 모델)에서 대사를 개선하며(Amuc_1100은 균체 효과를 **부분적으로** 재현), 특히 *A. muciniphila*의 **살균이 생균 대비 대사 개선 효과를 오히려 증대**시킴을 입증 — 「살균 ≥ 생균」 패러다임과 Amuc_1100 활성 성분 가설의 foundational 근거
+- 2019 Depommier RCT: 살균 *A. muciniphila*가 생균과 **동등 이상**의 인슐린 감수성 개선 (Plovier 2017 전임상 → 인체 proof-of-concept으로 연결). ⚠️ 원문 기준 **탐색적 파일럿**(40명 등록·32명 완료, 3개월, 임상 결과 판단용 검정력 없음)이며, 무작위 배정에도 **기저 시점 살균군의 인슐린이 위약군보다 유의하게 높고 인슐린 감수성은 낮았음** → 효과 크기 해석 시 주의
 
 ### 별도 분비 단백질: GLP-1 유도 인자 (Yoon 2021)
 
@@ -80,7 +80,7 @@ Amuc_1100과 별개로, *A. muciniphila*는 **L-cell 유래 GLP-1 분비를 유�
 - [[Jay's Knowledge Base/raw/12-bimagrumab-believe-phase2b-glp1-muscle-preservation\|raw/12-bimagrumab-believe-phase2b-glp1-muscle-preservation]]
 - `raw/13-hb05p-actrii-pathway-literature-survey-and-market` (내부 문서, 비공개)
 - `raw/14-hb05p-glp1-companion-strategic-positioning` (내부 문서, 비공개)
-- [[Jay's Knowledge Base/raw/442-perraudeau-2020-improvements-to-postprandial-glucose-control-in-su\|raw/442-perraudeau-2020-improvements-to-postprandial-glucose-control-in-su]] — WBF-011 다균주 프로바이오틱(A. muciniphila 포함) T2D RCT
+- [[Jay's Knowledge Base/raw/442-perraudeau-2020-improvements-to-postprandial-glucose-control-in-su\|raw/442-perraudeau-2020-improvements-to-postprandial-glucose-control-in-su]] — WBF-011 다균주 프로바이오틱(A. muciniphila 포함, 이눌린·*Clostridium*·*Bifidobacterium*·*Anaerobutyricum* 복합) T2D RCT: 1차 대사 평가변수 식후 총 혈당 AUC 위약 대비 −36.1 mg/dL/180 min(**p=0.050, 경계**)·HbA1c 개선, 1차 염증 평가변수 CRP는 유의차 없음 — 다균주 복합제라 *A. muciniphila* 단독 기여는 분리 불가
 - [[Jay's Knowledge Base/raw/488-arioli-2025-quantification-of-pasteurized-akkermansia-muciniphila\|raw/488-arioli-2025-quantification-of-pasteurized-akkermansia-muciniphila]] — 살균 *A. muciniphila* MucT의 flow cytometry 정량 프로토콜 및 6개 실험실 ring test (CV 12.3~24.1%)
 - [[Jay's Knowledge Base/raw/490-chmurska-2026-relationship-between-akkermansia-muciniphila-abundance\|raw/490-chmurska-2026-relationship-between-akkermansia-muciniphila-abundance]] — 운동-유도 체지방 감소에서 *A. muciniphila*의 매개자 역할, 기전(장벽·면역·SCFA·AMPK)
 - [[Jay's Knowledge Base/raw/491-gao-2026-combination-of-glp-1-receptor-agonist-and-akkermansia\|raw/491-gao-2026-combination-of-glp-1-receptor-agonist-and-akkermansia]] — Akk11 + semaglutide 병용 db/db T2D/MASLD 마우스 대사 개선 (체지방·간지질·LPS·내인성 GLP-1↑). 단, **lean mass는 추가 감소**·체성분 도구(TD-NMR) 한계로 근손실 보존 주장 미입증, "synergy" 통계 검증 부재 — 비판적 검토 필요
