@@ -14,6 +14,49 @@
 
 **속(genus) 수준 기능 다양성과 *A. muciniphila*의 우세 이유 (Sharma 2026)**: 인간 유래 *Akkermansia* 종 중 *A. muciniphila*가 **가장 흔하고 가장 잘 특성화**되어 있으나, **속 전체에는 아직 이해되지 못한 상당한 기능적 다양성(functional diversity)이 존재**한다. 다양한 *Akkermansia* 종의 기능적 능력을 multi-omic으로 분석해 ***A. muciniphila*가 다른 *Akkermansia* 종 대비 인간 마이크로바이옴에서 번성할 수 있게 하는 기전**을 규명했고, 뮤신 결합 단백질의 고유 계열인 **PEPCTERM 단백질이 in vivo 정착(colonization)에 필수**임을 제시했다 (뮤신 부착·내재화 기전 상세는 [[Jay's Knowledge Base/wiki/akkermansia-mechanisms\|akkermansia-mechanisms]] 참조). → ***A. muciniphila*를 넘어선 추가 *Akkermansia* 종을 프로바이오틱 플랫폼으로 활용**할 가능성을 시사하며, 종 분화 논의를 "신종 기재"에서 "종간 기능 차이의 기전적 이해"로 확장한다. 출처: Sharma, 2026, **학위논문(doctoral dissertation)**, Duke University, [[Jay's Knowledge Base/raw/583-sharma-2026-interactions-between-akkermansia-species-and\|raw/583-sharma-2026-interactions-between-akkermansia-species-and]] — peer-reviewed 저널 논문이 아니므로 인용 시 근거 수준에 유의.
 
+### ⭐ phylogroup → 종·아종 명명 체계의 확정판과 아종별 질환 연관 (Mueller 2024, 원문 확인)
+
+**위 Ndongo 2022·Kumar 2024가 「신종이 있다」까지 갔다면, 이 논문은 「AmI~AmVI 전체를 종·아종으로 정리하고 각 단위가 서로 다른 질환 결과와 연관된다」까지 간다.** Duke 대학 Valdivia 연구실이 234개 *Akkermansia* 완전/준완전 게놈(공개 221 + 신규 분리주 13; 인간 유래 207·비인간 26)을 Anvi'o 판게놈 워크플로로 분석했다 (Mueller et al., 2024, *Microbiome Res. Rep.* 3:33, DOI 10.20517/mrr.2024.09, [[Jay's Knowledge Base/raw/697-mueller-2024-pangenomic-analysis-identifies-correlations-between\|raw/697-mueller-2024-pangenomic-analysis-identifies-correlations-between]]).
+
+**① 명명 체계 (원문 Table 1)** — ANI 95%를 종, 98%를 아종 경계로 적용:
+
+| 기존 표기 | 제안 명명 | 표준균주 | 평균 게놈 크기 |
+|---|---|---|---|
+| AmIa | ***A. muciniphila* subsp. *muciniphila*** | **MucT (ATCC BAA-835 = DSM 22959)** | 2.743 Mbp |
+| AmIb | ***A. muciniphila* subsp. *communis*** (신규 제안) | Akk1570ᵀ (비만 소아 분변) | 2.816 Mbp |
+| AmII | *A. massiliensis* | Marseille-P6666ᵀ | 3.112 Mbp |
+| AmIII | (신종에 해당하나 **분리주 미확보로 명명 보류**) | — | 2.956 Mbp |
+| AmIV | *A. biwaensis* | WON2089ᵀ | 3.213 Mbp |
+| AmV | ***A. ignis*** (신규 제안; 마우스 장염 모델 유래) | MmAkk2ᵀ | 2.809 Mbp |
+| AmVI | ***A. durhamii*** (신규 제안; 본 연구에서 처음 정의) | RCC_12PDᵀ (신세포암 환자 분변) | 3.161 Mbp |
+
+- **16S rRNA로는 이 구분이 재현되지 않는다**: 어떤 phylogroup 쌍도 통상의 종 경계(97%)를 넘지 못했고, 98.65% 기준에서는 AmIV+AmVI만 신종이 된다. 즉 **16S 기반 프로파일링으로는 종 수준 동정이 불가능**하며 전장게놈 ANI·core gene 계통이 필요하다. **V3–V4 영역으로도 종 수준 할당은 가능**했으나(분리주 대조 31/34 = 91% 일치), **AmIa/AmIb 아종 구분은 16S로 불가**였다.
+- **표현형 뒷받침**: 16개 분리주의 지방산(FAME) 프로파일 PCA가 (i) *A. muciniphila*+*A. ignis*, (ii) *A. massiliensis*, (iii) *A. biwaensis*+*A. durhamii* 3군으로 분리(PC1+PC2 = 61.6%). 추정 대사능에서도 **동화적 황산염 환원 유전자는 *A. massiliensis*·*A. biwaensis*에 부재**, **코발라민(B12) 생합성은 *A. massiliensis* 고유**, **다제내성 펌프는 AmIa·AmIb에만 존재**하는 차이가 확인됐다.
+
+**② 아종이 질환 연관의 방향을 바꾼다 (원문 Figure 3–4)** — 공개 메타게놈 재분석:
+
+| 코호트 | 결과 |
+|---|---|
+| 소아 비만 (POMMS) | *A. muciniphila*·*A. massiliensis* 유의차 없음; *A. biwaensis*만 유의(P=0.0368)하나 **검출률 자체가 낮아(대조 8.2%·사례 2.2%) 검정력 제한** |
+| IBD 통합 3개 연구 (n=358) | *A. muciniphila* UC에서 감소(P<0.0001). **아종 분해 시 AmIa는 CD·UC 양쪽에서 감소**(P=0.0178·0.0015), **AmIb는 UC에서만 감소**(P=0.0121) |
+| NSCLC 면역관문억제제 | *A. muciniphila* 우점 환자의 생존 개선(**HR 0.580**, 95% CI 0.408–0.820, P=0.002). **아종 분해 시 AmIa만 유의**(HR 0.492, 0.319–0.744, P=0.001), **AmIb는 비유의**(HR 0.689, 0.434–1.062, P=0.101). *A. massiliensis*·*A. biwaensis*는 생존 차이 없음 |
+
+- 저자들의 결론: **「*Akkermansia*가 좋다」가 아니라 「어느 종·아종이 우점하는가」가 연관의 실체**이며, 프로바이오틱 개발 시 **목표 효능별로 어느 phylogroup이 가장 강하게 연관되는지, 그리고 *피해야 할* phylogroup이 무엇인지를 함께 봐야 한다.**
+- **⚠️ 저자 명시 한계**: 신종들은 인간에서 드물고 존재비가 낮다(*A. ignis* 분리주 5개, *A. durhamii* 2개뿐) → 질환 연관 검정력 부족. API 20A 생화학 키트는 배지가 *Akkermansia* 배양과 호환되지 않아 활용도가 제한적. StrainR의 AmIa/AmIb 구분에도 한계가 있다(92개 시료에서 두 아종이 ~23%/72% 고정비로 검출된 것은 알고리즘 한계일 가능성). 교신저자 Valdivia는 Bloom Sciences 공동창업자(연구 자금·분석에는 미관여라고 명시).
+
+> 💡 **개발 관점의 함의 (본 문서의 해석)**: ① **산업·임상 표준균주 MucT = AmIa = subsp. *muciniphila***이고, NSCLC ICI 생존 연관이 유의했던 쪽도 AmIa다 — 즉 기존 MucT 기반 근거는 **「운 좋게도」 가장 유리한 아종 위에 쌓여 있다**. ② 반대로 **AmIb(subsp. *communis*)가 MAG·분리주 기준으로는 더 흔하다**는 점은, 인체 관찰연구에서 「*Akkermansia* 존재비」만 본 결과가 **실제로는 아종 혼합을 본 것**임을 뜻한다 — [[Jay's Knowledge Base/wiki/akkermansia-clinical-evidence\|관찰 연구의 상충 근거]]( Ramezani Kashal 2026 등)를 해석할 때 **아종 미분해가 교란 요인 후보**로 추가된다. ③ 규제·CMC 측면에서 **균주 동일성 서류에 phylogroup/아종 수준 동정 근거를 포함**하는 것이 안전하다 ([[Jay's Knowledge Base/wiki/lbp-regulatory-cmc\|lbp-regulatory-cmc]]). ④ **16S(특히 속 수준 보고)로는 종·아종 동정 불가**라는 점은 자사 임상·관찰 데이터의 분석 사양에도 직접 적용된다 ([[Jay's Knowledge Base/wiki/microbiome-analysis-technologies\|microbiome-analysis-technologies]]).
+
+### 속의 실제 규모 — 생물학적 종 31개, 인간에서 13개 (Molteni 2025, 원문 확인)
+
+Mueller 2024가 **인간 분리주 중심**이었다면, 이 연구는 **숙주 범위를 동물계 전체로 확장**한 최대 규모 phylotaxonomic 분석이다 (Molteni, Forni, Cagliani & Sironi, 2025, *Biology Direct* 20:90, DOI 10.1186/s13062-025-00680-5, [[Jay's Knowledge Base/raw/695-molteni-2025-the-genus-akkermansia-is-populated-by-a-multitude-of\|raw/695-molteni-2025-the-genus-akkermansia-is-populated-by-a-multitude-of]]). BV-BRC에서 1,887개 게놈을 받아 발산 균주 제외 후 **1,626개**(인간 352·마우스 1,118 + 조류·파충류·양서류 포함 다수 동물)를 분석했다.
+
+- **종 수**: ANI 96% 기준과 **생물학적 종 개념(BSC) 기반 PopCOGenT**(유전자 흐름 단절로 종 경계를 정의) 두 방식이 **고도로 일치**하여 **31개 유전적으로 격리된 생태 단위**를 확인했고, 그중 **13개가 인간 장에서 검출**된다. 5대 우점종은 *A. muciniphila*(AmI)·*A. ignis*(AmV)·*A. massiliensis*(AmII)·*A. biwaensis*(AmIV)·*A.* sp004167605. 게놈 수를 40·160개로 바꿔 재분석해도 단위 수는 동일했다.
+- **숙주 특이성은 거의 없다**: 계통적으로 먼 동물에서 같은 종이 검출되고, **부속유전체(accessory gene) 조성도 숙주·식이가 아니라 게놈 크기를 반영**했다. *A. muciniphila*·*A. ignis*는 평균 게놈이 작고, *A. massiliensis* 또는 *A.* sp004167605/*A. biwaensis*를 특징짓는 유전자군의 **일부만 보유**한다. 저자 해석: 뮤신을 유일 탄소·질소원으로 쓸 수 있는 **점막 niche 특화** 덕분에 숙주를 가리지 않고 정착한다.
+- **🔴 마우스 모델 번역성에 직접 영향 — *A. muciniphila* 집단 구조**: 519개 게놈 STRUCTURE 분석(최적 K=7)에서 인간 유래 게놈은 **AmIa/AmIb로 명확히 갈리지만**, 마우스 유래 게놈에는 **마우스 특이적 집단 3개(mouse_1~3)** 가 따로 존재하고 **혼합(admixture) 증거가 거의 없다.** 저자들은 마우스에서 발견되는 AmIa/AmIb는 **사람에서 최근 전파된 것**이고, 마우스 특이 집단은 사육 과정의 **병목·경쟁 배제로 유전적으로 표류한 집단**으로 해석한다. 야생 마우스에서는 *Akkermansia*가 검출된 적이 없다는 기존 보고와도 맞물린다.
+- 저자 결론: ***Akkermansia*의 유전적 다양성은 실험 설계 단계에서 고려되어야 하며**, 기존에 「*A. muciniphila* 효과」로 귀속된 일부 결과는 **재규정(recharacterization)이 필요할 수 있다**. 자금은 이탈리아 보건부 Ricerca Corrente, COI 없음.
+
+> 💡 **본 문서 서사와의 정합 (해석)**: Mueller 2024(인간 아종 ↔ 질환)와 Molteni 2025(속 전체 ↔ 숙주·집단 구조)는 **같은 결론의 두 축**이다 — 「*Akkermansia*」도 「*A. muciniphila*」도 **효능 단위가 아니다.** 실무적으로는 두 가지가 남는다: ① **마우스 효능 데이터를 인체로 옮길 때, 투여 균주가 인체 유래 AmIa(MucT 등)인지 마우스 특이 집단인지가 번역성의 전제**가 된다(자사 데이터는 HB05P 등 **인체 유래 균주 기반**이라는 점을 명시적 강점으로 둘 수 있다). ② [[Jay's Knowledge Base/wiki/akkermansia-strain-landscape#개방형 판게놈(open pangenome)과 균주 수준 우선순위 결정 (Arlan 2026)\|Arlan 2026]]의 개방형 판게놈 구조와 합치면, **신규 분리주 확보 = 신규 유전자·신규 종의 추가**이므로 균주 라이브러리 자체가 자산이 된다.
+
 ---
 
 ## 균주 안정성 (Strain Stability)

@@ -130,7 +130,7 @@ GLP-1은 **식후(postprandially) 장내분비세포에서 주로 분비**되는
 
 💡 **HB05P/포스트바이오틱 관점의 함의 (본 문서의 해석)**:
 1. **경쟁 모달리티에 대한 가장 유용한 반론 자료**: 「조작 생균이 GLP-1을 장에서 만들어 준다」는 서사는 투자·BD 맥락에서 매력적이지만, 본 종설은 그 분야 내부에서 **활성 산물의 체내 노출과 경로 인과성이 미입증**이라고 평가한다. 자연 분리주 기반 포스트바이오틱이 **GMM 규제 경로·유전 안정성 부담을 지지 않는다**는 점과 함께 쓰면 포지셔닝 논거가 된다.
-2. **섀시 기여분 분리 요구는 우리에게도 적용된다**: 「조작 회로 vs 섀시」를 분리하라는 요구는, 포스트바이오틱에서 **「정제 effector(Amuc_1100) vs 살균 전균체」의 기여분 분리** 요구와 구조가 같다. 이 점에서 [[Jay's Knowledge Base/wiki/akkermansia-mechanisms#⭐ Amuc_1100 단독이 생균·살균 전균체의 효능을 「재현」 — PCOS 마우스 head-to-head (Peng 2026)\|Peng 2026의 3군 head-to-head]] 같은 설계가 방법론적으로 요구 수준을 충족하는 형태다.
+2. **섀시 기여분 분리 요구는 우리에게도 적용된다**: 「조작 회로 vs 섀시」를 분리하라는 요구는, 포스트바이오틱에서 **「정제 effector(Amuc_1100) vs 살균 전균체」의 기여분 분리** 요구와 구조가 같다. 이 점에서 [[Jay's Knowledge Base/wiki/akkermansia-mechanisms#⭐ Amuc_1100 단독의 PCOS 마우스 효능 — 「재현」의 실제 강도 (Peng 2026, **전문 검증 완료**)\|Peng 2026의 3군 head-to-head]] 같은 설계가 방법론적으로 요구 수준을 충족하는 형태다.
 3. **「활성 산물 노출 미입증」은 우리 쪽 데이터에도 그대로 적용된다 (2026-11-26 추가)**: 이 비판을 경쟁 모달리티에만 쓰는 것은 자기기만이다. [[Jay's Knowledge Base/wiki/akkermansia-mechanisms#⭐ Amuc_1100 단독의 PCOS 마우스 효능 — 「재현」의 실제 강도 (Peng 2026, **전문 검증 완료**)\|Peng 2026]]의 전문 검증 결과, 경구 투여한 Amuc_1100의 난소 도달을 보인 형광 추적은 저자들 스스로 *"fluorescence imaging cannot distinguish intact fusion proteins from labeled fragments… do not establish that **intact, biologically active** Amuc_1100 reaches the ovary"* 로 한정했고, **군당 건강 마우스 1마리**의 탐색적 실험이었다. 즉 **「온전한 활성 산물의 in vivo 노출」은 조작 생균이든 정제 포스트바이오틱이든 공통의 미해결 관문**이다 — 분야 공통 과제로 정리하는 편이 정직하고, 역으로 이를 먼저 해결하면 차별점이 된다.
 4. **⚠️ 근손실·체성분은 다루지 않는다**: 본 종설의 결과변수는 **혈당·체중** 중심이며, 제지방량·근기능은 검토 범위에 없다. 조작 미생물이든 포스트바이오틱이든 **내인성 GLP-1 분비를 높이는 접근이 근손실을 자동으로 해소하지 않는다**는 본 위키의 기존 유보([[Jay's Knowledge Base/wiki/glp1-muscle-loss\|glp1-muscle-loss]])가 그대로 유지된다.
 

@@ -189,6 +189,8 @@ ActRII 차단 항체·15-PGDH 억제제 같은 약리적 축과 나란히, **「
 | 중재 축 | 대표 근거 | 표적 결과변수 | 근거 수준 |
 |---------|-----------|---------------|-----------|
 | 단백질 적정성(protein adequacy) | Prokopidis 2026, *Advances in Therapy* | 절대 단백질 섭취량 → 근량·근력·신체수행 | 종설 — 직접 시험 근거 부족 |
+| 미량영양소 보충 위험층화 | Baş 2026, *Nutrients* | 결핍 예방·thiamine red flag·단백질 목표 | 단독저자 종설 — 전문가 의견, 간접 근거 |
+| 결핍 실측 검증 | Reges 2026, *Eur. J. Intern. Med.* | 생화학 지표 7종(저transferrin만 유의) | 후향 코호트 n=20,799 — 선택편향 |
 | 정밀영양(precision nutrition) | Ruga 2026, *Pharmaceuticals* | 제지방 보존·미량영양소·마이크로바이오타·위장관 증상·순응도 | 종설 — 대부분 간접 근거 |
 | 운동 처방(exercise prescription) | Świerczek 2026, *Quality in Sport* / Jennings 2026 ICR 코호트 | 악력·보행속도·VO₂max·SMM | 서술적 종설 + 후향 코호트 |
 | 다중 중재 병용(multimodal) | Mendias 2026, *Obesity Pillars* | LBM·SMM·악력·HbA1c·hs-CRP·PROMIS | 후향 케이스 시리즈 — 비대조, 성분별 귀속 불가 |
@@ -206,6 +208,45 @@ ActRII 차단 항체·15-PGDH 억제제 같은 약리적 축과 나란히, **「
 **포지셔닝 의의**: 본 문헌은 GLP-1 유도 근손실을 수용체 매개 직접 이화 작용이 아니라 **영양학적으로 매개된 이차성 근감소증(secondary sarcopenia)** 으로 명시적으로 프레이밍한다. 이는 [[Jay's Knowledge Base/wiki/glp1-muscle-loss#식욕 억제의 정량화 — 표준화 ad libitum 점심 섭취 −271 kcal (Quan 2026)\|Quan 2026]]의 「−271 kcal」과 [[Jay's Knowledge Base/wiki/glp1-muscle-loss#DXA 기반 정량화 — Phase 3 RCT 메타분석 (Alaycı 2026)\|Alaycı 2026]]의 「LBM −1.96 kg」을 잇는 인과 서사를 완성하는 동시에, 개입 지점이 **약물이 아니라 식단**일 수 있음을 뜻한다. [[Jay's Knowledge Base/wiki/sarcopenia\|sarcopenia]]에 정리된 단백질 1.2~1.6 g/kg/day 권고, [[Jay's Knowledge Base/wiki/obesity-body-composition\|obesity-body-composition]]의 sarcopenic obesity 논의와 직접 연결.
 
 > ⚠️ 단, 본 문헌의 정량 근거는 **liraglutide 기반**이다. semaglutide·tirzepatide 등 식욕 억제가 더 강력한 약제에서 단백질 비율이 동일하게 보존되는지는 확인되지 않았으며, 저자들도 「더 강력한 식욕 억제에서 절대 섭취량 감소 위험이 크다」고 지적할 뿐 해당 약제의 실측치를 제시하지 않는다.
+
+### 단백질 목표치의 상한과 반응자 표현형 — 노인 단백질 영양 근거의 현 위치 (Mózes 2026, 원문 확인)
+
+Prokopidis 2026이 GLP-1RA 치료 중 **단백질 섭취 부족**을 경고했다면, 이 종설은 **「그래서 얼마를, 누구에게」에 대한 노인 영양 분야의 현 근거 수준**을 정리한다 (Mózes, Lipécz, Varga et al., *Nutrients* 2026, 18(24):4171, DOI 10.3390/nu18244171, [[Jay's Knowledge Base/raw/696-mózes-2026-protein-nutrition-and-muscle-aging-a-geroscience\|raw/696-mózes-2026-protein-nutrition-and-muscle-aging-a-geroscience]]; 상세는 [[Jay's Knowledge Base/wiki/sarcopenia\|sarcopenia]]).
+
+- **목표치**: PROT-AGE ≥65세 **1.0~1.2 g/kg/일**(활동적 ≥1.2, 급·만성 질환 1.2~1.5), ESPEN 최소 1.0. 감량기 권고는 본 문서 Baş 2026의 **1.2~1.6 g/kg/일**과 겹친다.
+- **🔴 상한 제약**: **CKD G3–G5(비투석)는 KDIGO 2024 기준 0.8 g/kg/일, 진행 위험군은 1.3 g/kg/일 초과 회피.** 근감소증 노인은 creatinine 기반 eGFR이 신기능을 **과대평가**하므로 cystatin C 병용 추정을 권고한다. → GLP-1RA 사용자 중 **당뇨성 신병증 동반군에서 「고단백 companion」 메시지가 지침과 정면 충돌**할 수 있다는 뜻으로, 제품 라벨·사용 가이드의 금기·주의 문구 설계에 직접 걸린다 (본 문서의 해석).
+- **근거 수준의 냉정한 기준선**: 33개 메타분석(고유 연구 441편) 개괄에서 **건강한 고령자 전체로는 근량·근력·수행 모두 이득 없음**, 이득은 **만성질환 동반자·운동 병행 시**에 국한. **류신 단독 보충은 무효**(RCT 17편), 류신+비타민 D 병용에서만 악력·보행속도 개선.
+- **반응자 표현형 후보에 GLP-1RA 사용자가 포함**: 저자들은 incretin 기반 감량요법의 제지방 손실 맥락에서 **충분한 단백질·저항운동·근기능 모니터링**이 특히 중요하다고 적되, **연령 특이 단백질 목표치는 미확립**이라고 명시한다. 열량제한 중 고단백이 근량 손실을 줄인다는 근거(성인 47편 메타분석)는 있으나 **근력·기능 이득은 일관되지 않는다.**
+
+> 💡 **companion 전략 함의 (본 문서의 추론)**: ① 「단백질을 더」는 **보편 권고가 아니라 저섭취·근감소·근감소성 비만·급속 감량군에 대한 표적 권고**로 좁히는 편이 근거와 정합적이다 — Baş 2026의 위험층화 프레임과 같은 방향. ② 동시에 **신기능 상한이 명문화**되어 있으므로, 고단백을 전면에 세운 제품 서사는 **CKD 동반군 배제 또는 모니터링 조건**을 함께 제시해야 한다. ③ 평가변수 측면에서는 [[Jay's Knowledge Base/wiki/sarcopenia\|Van Heden 2026 COS]]가 **근력·수행능력·근육량·삶의 질·근감소증 상태** 5개를 최소 세트로 못 박았다는 점이 중요하다 — companion 제품 시험에서 **제지방량(DXA) 단독 종결점은 더 이상 설득 근거로 충분하지 않다.**
+
+### 누적 노출량과 영양 결핍 — 실사용 코호트의 「전반적 결핍 증가는 없었다」 (Reges 2026, 원문 확인)
+
+**Prokopidis 2026·Ruga 2026이 제기한 「섭취 감소 → 결핍」 우려를 생화학 지표로 직접 검증한 첫 대규모 실사용 코호트**다 (Reges, Winter, Wolff Sagy et al., 2026, *European Journal of Internal Medicine*, DOI 10.1016/j.ejim.2026.107316, [[Jay's Knowledge Base/raw/693-reges-2026-cumulative-glp-1-receptor-agonist-exposure-and\|raw/693-reges-2026-cumulative-glp-1-receptor-agonist-exposure-and]]). 이스라엘 Clalit 통합의료체계 데이터로, **당뇨 없는 BMI ≥30 성인**이 비만 목적으로 liraglutide(n=16,053) 또는 semaglutide(n=4,746)를 개시한 뒤 **7~12개월째 첫 검사치**를 평가했다. 노출량 대리지표는 **실제 수령(filled) 처방 건수**이며, 각 지표별로 **기저치가 정상인 환자만** 분석에 포함했다.
+
+| 결과 | liraglutide | semaglutide |
+|------|-------------|-------------|
+| 저transferrin 발생 (처방 1건 추가당) | OR **1.068** (95% CI 1.007~1.132) | OR **1.134** (95% CI 1.052~1.223) |
+| BMI 변화 보정 후 | OR 1.006 (0.933~1.086), p=0.873 — **귀무가설 쪽으로 소실** | OR **1.113** (1.015~1.220) — **유의성 유지** |
+| 그 외 지표(B12·ferritin·철·칼슘·총단백·비타민 D) | 누적 노출과 결핍 발생의 연관 없음 | 동일 |
+
+- **연속 수치(liraglutide, 다변량 선형회귀)**: transferrin ↓(β −0.883, CI −1.505~−0.260, p=0.005)·총단백 ↓(p<0.001)인 반면 **비타민 D ↑·칼슘 ↑·ferritin ↑**, 철·B12는 무변화 — 즉 지표별 방향이 엇갈린다
+- **체중 감량이 매개 변수**: 처방 건수가 많을수록 BMI 감소폭이 커지고(1건 −1.2%, 2건 −2.6%, ≥3건 −8.1%), BMI 변화 자체가 저transferrin과 연관(OR 0.926, CI 0.902~0.951) → liraglutide의 연관성은 **감량으로 대부분 설명**되나 semaglutide에서는 **추가 기전 가능성**을 저자들이 시사
+- **저자 명시 한계**: 관찰 설계로 인과 불가, **검사 미실시자 다수 제외로 선택편향**(semaglutide는 24,123명 중 4,746명만 분석), 수령 처방은 실제 복용·증량·용량을 반영하지 않음, **식이·비처방약·보충제 정보 없음**, 추적 1년은 체내 저장량이 큰 **B12 결핍 포착에 불충분**
+- **자금·COI**: 연구비 수령 없음. 단, 저자 중 Dicker는 Novo Nordisk·Eli Lilly로부터 연구비·자문료 수령 이력 신고
+
+**시사점**: 「GLP-1 → 광범위 미량영양소 결핍」이라는 단순 서사는 **적어도 치료 1년차·기저 정상군에서는 지지되지 않는다**. companion 제품의 근거 프레임을 **일반 결핍 보정**에서 **단백질 지표(저transferrin·총단백 감소)와 급속 감량군**으로 좁히는 것이 근거와 더 정합적이다 (본 문서의 추론). ⚠️ 기저치가 이미 비정상인 사용자, 1년 이후, 그리고 tirzepatide는 이 코호트가 다루지 않는다.
+
+### 미량영양소 보충의 위험층화 프레임 — 당뇨·비만·수술 후 경험의 이식 (Baş 2026, 원문 확인)
+
+Reges 2026이 「전반적 결핍 증가는 없다」를 보인 반면, **누가 위험군인지와 무엇을 어떻게 모니터링할지를 체계화**한 단독저자 서술적 종설이다 (Baş, 2026, *Nutrients* 18(23):4022, DOI 10.3390/nu18234022, [[Jay's Knowledge Base/raw/690-baş-2026-a-proposed-supplementation-framework-for-people-using\|raw/690-baş-2026-a-proposed-supplementation-framework-for-people-using]]). GLP-1RA 사용자가 주로 **당뇨·비만·비만수술 이력**이라는 기저 결핍 부담이 큰 세 집단에서 나온다는 점에 착안해, 해당 영역의 기존 지침 **25건**을 종합하여 **보편적 보충이 아닌 위험층화(risk-stratified) 보충 프레임**(Tier 1~4 누적 적용)을 제안한다.
+
+- **기저 부담**: 2형 당뇨에서 **최소 1개 이상의 미량영양소 결핍 유병률 45.3%**(메타분석 132편·52,501명), metformin은 **B12 결핍 위험을 약 2배**로 높이고 혈청 B12를 57~66 pmol/L 낮춤, 당뇨에서는 **신장 thiamine 손실** 증가
+- **사용 중 실측 근거**: 청구 데이터 461,382명에서 신규 영양결핍 진단이 **6개월 12.7%·12개월 22.4%**(비타민 D가 최다, 13.6%) — 단 ICD 코드 기반이라 **검사 시행 여부에 의존**하고 비노출 비교군이 없어 약물 귀속분은 불명. 식이 조사에서는 387명 평균 **753 kcal·단백질 33 g/일**, 단백질 권고 충족 **10% 미만**
+- **프레임 구성**: 전원에 **food-first 상담·단백질·저항운동**, 위험군에 복합 비타민미네랄·metformin 사용자 B12 검사·표적 비타민 D 평가, 수술 후에는 기존 요법 유지, **지속 구토 시 조기 thiamine**(모든 tier를 무시하는 red flag). 단백질 목표는 감량기 **1.2~1.6 g/kg/day**이나 CKD 지침과 충돌하는 지점을 별도 논의
+- **저자 자기 진단**: 프레임은 **단독저자 전문가 의견**이며 패널 검증을 받지 않았고, 근거 대부분이 **간접적**이어서 Delphi·전향 검증이 필요하다고 명시. 자금 없음, COI 없음
+
+> 💡 **companion 관점 (중요)**: 본 종설은 **프로바이오틱·프리바이오틱·포스트바이오틱 제품을 루틴 사용 권고 대상에서 명시적으로 제외**한다. 근거로는 GLP-1RA가 장내 미생물총을 재편하고 기저 미생물총이 반응을 좌우할 수 있으나 **인체 데이터가 관찰적이며 식이·감량·metformin에 교란**되어 있고, 균주 시너지 근거는 **마우스 연구**이며, **GLP-1RA 사용자를 대상으로 한 무작위 시험이 없다**는 점을 든다. 등재 조건도 명시했다 — **바이오마커가 아니라 기능·제지방량·내약성·체중 유지 중 하나에서 GLP-1RA 사용자 대상 시험이 이익을 보여야 한다.** 미보고 등록 시험으로 NCT07760948·NCT06215196·NCT06221696·ChiCTR2500096405를 든다. 이는 [[Jay's Knowledge Base/wiki/glp1-muscle-loss#정밀영양과 GLP-1 RA의 통합 (Ruga 2026)\|Ruga 2026]]이 「마이크로바이오타 조절」을 정밀영양의 정식 도메인으로 등재한 것과 **동일 근거 상태에 대한 더 보수적인 판정**으로, companion 사업의 진입 장벽이자 선점 기회를 동시에 규정한다 (본 문서의 추론).
 
 ### 정밀영양과 GLP-1 RA의 통합 (Ruga 2026)
 
@@ -346,6 +387,20 @@ Koufakis et al. (2026, *Advances in Therapy*, DOI 10.1007/s12325-026-03804-z, [[
 - **연구 방향**: lean mass 단독이 아닌 **근질(quality)·기능**을 우선 평가해야 함
 
 **시사점**: [[Jay's Knowledge Base/wiki/glp1-muscle-loss#⛑ 「비례적 손실인가 선택적 손실인가」 — RCT 8편 + NMA 22편의 수렴 (Ataei 2026)\|Ataei 2026]]·[[Jay's Knowledge Base/wiki/glp1-muscle-loss#「감량인가 근손실인가」 — 세포 기전과 lean mass 보존 전략 종합 (Sukurica, *DOM*)\|Sukurica]]에 이어 「GLP-1 특이적 근손실」 서사를 약화시키는 세 번째 문헌이다. companion 포지셔닝은 **전체 GLP-1 사용자**가 아니라 **위 고위험군**(고령·근감소·CKD 등)을 1차 표적으로 좁히고, 평가지표를 **근력·신체수행·근질**로 두는 방향이 근거와 더 정합적이다 (본 문서의 추론). ⚠️ 관점 논문으로 새 데이터 없음, 초록 기반 정리.
+
+### 근감소성 비만에서의 해석 프레임 — 「제지방 손실 ≠ 근감소증」 (Miramontes-González 2026, 원문 확인)
+
+Koufakis 2026의 재해석 논지를 **근감소성 비만(sarcopenic obesity, SO)** 이라는 특정 고위험 표현형으로 좁혀, **체성분·근력·신체수행·영양을 함께 읽는 해석 틀**을 제시한 서술적 종설이다 (Miramontes-González, Carretero-Gómez & Pérez-Martínez, 2026, *European Journal of Internal Medicine*, DOI 10.1016/j.ejim.2026.107314, [[Jay's Knowledge Base/raw/692-miramontes-gonzález-2026-sarcopenic-obesity-and-incretin-based-therapies\|raw/692-miramontes-gonzález-2026-sarcopenic-obesity-and-incretin-based-therapies]]). PubMed·Embase·Scopus·Google Scholar 구조화 비체계적 검색 기반.
+
+- **개념 구분**: ESPEN/EASO 기준의 SO 진단은 **근기능 저하(악력·기립검사) + 체성분 이상**을 함께 요구한다. 따라서 치료 중 제지방량 감소는 **체성분 측정치의 변화일 뿐 SO 진단이 아니며**, 확립된 SO의 나쁜 예후를 치료 관련 제지방 손실에 그대로 외삽할 수 없다. DXA 제지방량은 장기·뼈·수분을 포함해 **골격근량과 동일하지 않다**
+- **시험별 체성분 수치**: STEP 1 DXA 하위연구(semaglutide 2.4 mg, 68주, 약 −15%) 지방량 −19.3%·내장지방 −27.4%·제지방 −9.7%, 제지방 **비율은 약 3%p 상승**; SURMOUNT-1(tirzepatide, 72주, 약 −21%) 지방 −33.9%·제지방 −10.9%로 **감량분의 약 75%가 지방·25%가 제지방**
+- **중재 간 비교(핵심)**: RCT 20편·15,782명 메타분석에서 감량분 중 제지방 비율은 semaglutide **35.2%**·tirzepatide 25.4%·liraglutide 26.8%로, 생활습관 중재(26.2%)와 유사한 반면 **생활습관 + 저항운동이 17.5%로 가장 유리**. ≥10% 감량 시험만 모은 다른 메타분석은 식이 단독 22.3%·식이+운동 7.7% vs incretin 33.3%·비만수술 34.2%로 보고(단 incretin 시험 5편만 적격). → 저자 결론은 **현 비교 근거로는 incretin이 동등 감량 대비 제지방을 불균형하게 더 잃는지 확정할 수 없다**는 것
+- **SEMALEAN 코호트**(semaglutide 2.4 mg, 106명, 12개월): 제지방 7개월째 약 −3 kg 후 안정화, **악력 개선**, **SO 유병률 49% → 33%** — 단 비대조 전향 연구
+- **동화 병용의 현 위치**: EMBRAZE(apitegromab + tirzepatide, n=102, 24주) 제지방 손실 **−1.9 kg 감소**(감량분 중 제지방 14.6% vs 30.2%)이나 **완료자 분석·80% CI·기능 지표 군간 차 없음**; BELIEVE(bimagrumab + semaglutide, 507명, 72주) 감량분의 **약 92%가 지방**·제지방 약 −3% vs 단독 −7%이나 **SF-36 신체기능은 위약과 차이 없음**; COURAGE(trevogrumab, 975명) 제지방 손실 약 절반, MRI 대퇴근용적 손실 26주 **64~73% 감소**
+- **제안 프레임**: 체성분·근력·신체수행·영양·내약성 4개 도메인을 **예상 패턴 / 불확실 / 유해 가능**으로 분류하고 각각에 조치를 대응시킨다. 판정 기준은 환자 본인의 치료 전 값 대비 변화이며, 임상적 의미 기준으로 보행속도 **약 0.1 m/s**·SPPB **약 1점**을 예시한다. **10% 감량 역치는 실용적 참조치이며 검증된 cut-off가 아니다**
+- **저자 명시 한계**: 근거 대부분이 **SO로 선별되지 않은 인구**에서 나온 **간접 근거**이며, 제안 프레임은 **전향적으로 검증되지 않은 전문가 의견**이다. 측정된 기능이 보존되었다는 사실만으로 제지방 손실이 장기적으로 무해하다고 할 수 없다고 스스로 못 박는다. COI 없음
+
+**시사점**: (1) 「감량분의 제지방 비율」을 중재 간 비교로 제시한 메타분석 수치(semaglutide 35.2% vs 생활습관+저항운동 17.5%)는 **저항운동 병행의 상대적 우위**를 가장 명확히 수치화한 근거로, [[Jay's Knowledge Base/wiki/glp1-muscle-loss#구조화된 운동·재활 통합 — Pritikin ICR 코호트 (Jennings 2026)\|Jennings 2026]]과 같은 방향이다. (2) 1차 표적을 **SO 표현형**으로 좁히고 평가지표를 **근력·신체수행**에 두라는 권고는 [[Jay's Knowledge Base/wiki/glp1-muscle-loss#「근손실인가 생리의 회복인가」 — incretin 근감소 우려의 재해석 (Koufakis 2026)\|Koufakis 2026]]과 수렴하며, ActRII 경로 후보(HB05P 포함)가 **근량 수치만으로는 차별화되지 않는다**는 압력을 재확인한다 — BELIEVE·EMBRAZE 모두 체성분은 개선했으나 기능 지표에서 위약과 차이를 내지 못했다 (본 문서의 추론). cf. [[Jay's Knowledge Base/wiki/sarcopenia\|sarcopenia]]·[[Jay's Knowledge Base/wiki/obesity-body-composition\|obesity-body-composition]]
 
 ### 근감소증 신약의 「번역 갭」 — 생물학적 제제는 운동을 대체하지 못한다 (Travieso 2026)
 
@@ -631,6 +686,10 @@ Shin 2026은 성격이 다르다 — 기전·임상 문헌이 아니라 **미국
 - [[Jay's Knowledge Base/raw/637-chun-2026-effects-of-creatine-supplementation-with-and-without\|raw/637-chun-2026-effects-of-creatine-supplementation-with-and-without]] — 45~65세 64명 12주 이중맹검 RCT (*J. Int. Soc. Sports Nutr.* 2026, ISRCTN83081058): 크레아틴 2×5 g/일이 운동·식이 중재 유무와 무관하게 제지방량·근력·근지구력↑, **감량 식이 병행 시 체지방률 감소폭↑**. GLP-1RA 병용은 미검증
 - [[Jay's Knowledge Base/raw/650-sukurica-unknown-weight-loss-or-muscle-loss-cellular-mechanisms-and\|raw/650-sukurica-unknown-weight-loss-or-muscle-loss-cellular-mechanisms-and]] — GLP-1 기반 요법 중 lean mass 변화의 세포 기전·골격근 보존 전략 종설 (Sukurica, Sengul & Uysal Cinar, *Diabetes, Obesity and Metabolism*, DOI 10.1111/dom.71422, **출판 연도 확인 필요**): **lean/fat-free mass 감소 ≠ 수축성 골격근 소실**, incretin 요법의 근내지방·염증·미토콘드리아 경유 근질 개선 가능성, 빠른 감량·영양 부족이 취약군 위험 요인, 단백질·저항운동·GI 부작용 관리·기능 모니터링 권고, 동화 병용은 연구 단계 — 근력·신체수행으로 평가
 - [[Jay's Knowledge Base/raw/662-travieso-2026-bridging-the-translational-gap-in-sarcopenia\|raw/662-travieso-2026-bridging-the-translational-gap-in-sarcopenia]] — 근감소증 신규 생물학적 제제와 생활습관 중재 통합 서술적 종설 (Travieso et al., *ACS Nutrition Science* 2026, DOI 10.1021/acsnutrsci.6c00069): 호르몬·myokine·myostatin·미토콘드리아·유전자 기반 후보 전반에서 **바이오마커 개선 ≠ 기능 이득**, **운동 + 영양 최적화만이 근량·기능 모두 신뢰성 있게 개선**, 기능 평가변수 1차 기준화와 운동·영양 **보완형 adjunct** 설계 제안. cf. [[Jay's Knowledge Base/wiki/sarcopenia\|sarcopenia]]
+- [[Jay's Knowledge Base/raw/693-reges-2026-cumulative-glp-1-receptor-agonist-exposure-and\|raw/693-reges-2026-cumulative-glp-1-receptor-agonist-exposure-and]] — **누적 GLP-1RA 노출과 영양 결핍 후향 코호트** (Reges et al., *Eur. J. Intern. Med.* 2026, DOI 10.1016/j.ejim.2026.107316, **원문 확인**): 당뇨 없는 BMI ≥30 성인 liraglutide 16,053명·semaglutide 4,746명, 7~12개월 생화학 지표. 수령 처방 1건당 **저transferrin만** 유의(liraglutide OR 1.068 CI 1.007~1.132 / semaglutide OR 1.134 CI 1.052~1.223), **BMI 변화 보정 후 semaglutide만 유지**(OR 1.113). B12·ferritin·철·칼슘·총단백·비타민 D는 **연관 없음** → 치료 1년차·기저 정상군에서 광범위 결핍 증가는 관찰되지 않음. ⚠️ 검사 미실시자 다수 제외로 선택편향, 수령≠복용, 식이·보충제 정보 없음, B12 포착에 1년은 부족. 연구비 없음(저자 1인 Novo·Lilly 수령 이력 신고)
+- [[Jay's Knowledge Base/raw/690-baş-2026-a-proposed-supplementation-framework-for-people-using\|raw/690-baş-2026-a-proposed-supplementation-framework-for-people-using]] — **GLP-1RA 사용자 보충 프레임 제안** 단독저자 서술적 종설 (Baş, *Nutrients* 2026, 18(23):4022, DOI 10.3390/nu18234022, **원문 확인**): 지침 25건 종합한 **위험층화 Tier 1~4**. 2형 당뇨 결핍 유병률 **45.3%**(132편·52,501명), metformin이 B12 결핍 위험 **약 2배**, 청구데이터 461,382명 신규 결핍 진단 **12개월 22.4%**(비타민 D 13.6%), 식이조사 387명 **753 kcal·단백질 33 g/일**·권고 충족 10% 미만. 전원 food-first·단백질·저항운동 + 위험군 표적 검사, 지속 구토 시 조기 thiamine. 💡 **프로바이오틱·프리바이오틱·포스트바이오틱은 루틴 사용 비권고** — 인체 데이터 관찰적·교란, 균주 시너지는 마우스, **GLP-1RA 사용자 RCT 부재**; 등재 조건은 **바이오마커가 아닌 기능·제지방·내약성·체중 유지 종결점**. ⚠️ 전문가 의견·패널 미검증·간접 근거 (자금 없음, COI 없음)
+- [[Jay's Knowledge Base/raw/692-miramontes-gonzález-2026-sarcopenic-obesity-and-incretin-based-therapies\|raw/692-miramontes-gonzález-2026-sarcopenic-obesity-and-incretin-based-therapies]] — **근감소성 비만(SO)과 incretin 요법** 서술적 종설 (Miramontes-González et al., *Eur. J. Intern. Med.* 2026, DOI 10.1016/j.ejim.2026.107314, **원문 확인**): ESPEN/EASO 기준상 **제지방 손실 ≠ SO 진단**, DXA 제지방 ≠ 골격근. RCT 20편·15,782명에서 감량분 중 제지방 비율 semaglutide **35.2%**·tirzepatide 25.4%·liraglutide 26.8% vs 생활습관 26.2%·**생활습관+저항운동 17.5%** → 중재 간 비교로는 incretin 특이적 불균형 손실 **확정 불가**. SEMALEAN(106명·12개월) 제지방 −3 kg 후 안정·악력 개선·**SO 유병률 49%→33%**(비대조). 체성분·근력·수행·영양 4도메인 해석 프레임 제안(보행속도 0.1 m/s·SPPB 1점 기준, 10% 역치는 비검증 참조치). ⚠️ 근거 대부분 SO 미선별 인구의 간접 근거, 프레임은 전향 검증 안 됨. COI 없음
+- [[Jay's Knowledge Base/raw/696-mózes-2026-protein-nutrition-and-muscle-aging-a-geroscience\|raw/696-mózes-2026-protein-nutrition-and-muscle-aging-a-geroscience]] — **단백질 영양과 근육 노화 지오사이언스 종설** (Mózes et al., *Nutrients* 2026, 18(24):4171, DOI 10.3390/nu18244171, **원문 확인**): PROT-AGE 1.0~1.2 g/kg/일(질환 시 1.2~1.5) vs **CKD G3–G5 KDIGO 0.8·진행 위험군 1.3 초과 회피**(근감소증 노인은 creatinine eGFR 과대평가 → cystatin C 병용). 메타분석 33편 개괄에서 **건강 고령자는 이득 없음**, 류신 단독 무효. GLP-1RA/이중 작용제 사용자를 반응자 표현형에 포함하되 **연령 특이 목표치는 미확립**. 상세 [[Jay's Knowledge Base/wiki/sarcopenia\|sarcopenia]]
 - [[Jay's Knowledge Base/raw/642-koufakis-2026-losing-muscle-or-restoring-physiology-reframing-the\|raw/642-koufakis-2026-losing-muscle-or-restoring-physiology-reframing-the]] — incretin 치료 중 lean mass 감소를 **생리적 체성분 재편**으로 재해석한 관점 논문 (Koufakis et al., *Adv. Ther.* 2026, DOI 10.1007/s12325-026-03804-z): 감량의 약 1/4~1/3이 lean mass로 타 감량 중재와 유사, 지방 우선 감소·lean/fat 비율 개선·기능·QoL 개선 연관, **고위험군(고령·근감소·노쇠·CKD·CVD·염증·영양불량)은 근력·수행 평가 + 단백질 + 저항운동 병행**, 근질·기능 중심 연구 권고
 
 ### 모니터링 중 (초록 미확보)
@@ -641,6 +700,7 @@ Shin 2026은 성격이 다르다 — 기전·임상 문헌이 아니라 **미국
 - [[Jay's Knowledge Base/raw/674-mota-2026-will-sarcopenia-preventative-pharmacology-ensure-the\|raw/674-mota-2026-will-sarcopenia-preventative-pharmacology-ensure-the]] — 「근감소증 예방 약리요법이 GLP-1 계열 치료의 장기적 성공을 보장할 것인가」 (Mota, Aguiar & Fonseca, *Expert Opinion on Pharmacotherapy* 2026, DOI 10.1080/14656566.2026.2764003). **원문 확인(2026-11-26)** — 초록 없는 Expert Opinion. 근보존 약리요법(enobosarm·bimagrumab)이 GLP-1 치료의 장기 가치를 높일 수 있으나 lean mass 증가 ≠ 기능 개선이므로 저항운동·영양 병행이 최선이라는 결론 → companion 전략도 「운동·영양 위 add-on」 포지셔닝이 근거에 부합
 - [[Jay's Knowledge Base/raw/684-habib-2026-a-comparative-analysis-of-the-safety-and-tolerability\|raw/684-habib-2026-a-comparative-analysis-of-the-safety-and-tolerability]] — 경구 small-molecule GLP-1 RA(orforglipron 중심) vs 주사 펩타이드 GLP-1 RA의 안전성·내약성 비교 (Habib et al., *Endocrine* 2026, DOI 10.1007/s12020-026-04878-z). **초록 미확보 · 모니터링** — 목적 문장만 확보, 결과 인용 불가
 - [[Jay's Knowledge Base/raw/651-ataei-2026-effects-of-glp-1related-therapies-on-lean-mass-and\|raw/651-ataei-2026-effects-of-glp-1related-therapies-on-lean-mass-and]] — incretin·multiagonist 요법의 lean mass·체성분 효과 서술적 종설 (Ataei & Ataei, *J. Fitness, Wellness, and Human Performance* 2026, DOI 10.70834/JFWHP-26-0004, 온라인 2026-10-16): **RCT 8편(순 감량 7편) 기반 — LM 감소가 총 감량의 약 25~40%** 로 **동일 감량 폭의 칼로리 제한·비만수술과 일치**하며, **총 체중 감소와 독립적인 선택적·불균형 LM 손실의 근거를 제시한 시험은 없음**(단 어느 시험도 이를 검출할 검정력 없음); 2025년 네트워크 메타분석(RCT 22편, 2024-11까지) LM ≈ 25%·LM 비율 불변으로 확증; **시상하부 비만(HO)은 에너지 결손 부재 시 LM 보존**이라는 예외; **중단 후 체중 재증가는 FM을 우선 회복해 기저 대비 체성분 악화**; 저항운동·충분한 단백질·지속가능한 생활습관 지원 권고(단 incretin 치료 인구에서의 직접 근거는 제한적)
+- [[Jay's Knowledge Base/raw/682-cueto-ureña-2026-glp-1-receptor-signaling-in-glioma-and-its-convergence\|raw/682-cueto-ureña-2026-glp-1-receptor-signaling-in-glioma-and-its-convergence]] — **GLP-1R의 종양학적 양면성** (Cueto-Ureña et al., *Nutraceuticals* 2026, 6(4):76, DOI 10.3390/nutraceuticals6040076, **원문 확인**): **GLP-1R이 소진 CD8⁺ T세포의 음성 공자극 수용체 — 작용제는 T세포 기능·면역관문차단 반응 억제, 길항은 회복**. 암 발생 위험은 RCT 148편 메타분석 RR 0.99(연관 없음), FDA boxed warning은 MTC 한정. → **암 환자 대상 GLP-1 companion 확장 서사의 경계 조건**. 상세 [[Jay's Knowledge Base/wiki/microbiome-cancer-immunotherapy\|microbiome-cancer-immunotherapy]]
 
 ### ActRII / SMAD2/3 기전 — primary literature
 - [[Jay's Knowledge Base/raw/630-oh-2026-the-force-producing-fraction-muscle-quality-as-a\|raw/630-oh-2026-the-force-producing-fraction-muscle-quality-as-a]] — **근질(muscle quality) = 힘 생산 분율**을 근감소증 치료 표적으로 재정의한 종설 (Oh, Ku & Oh, *Ageing Research Reviews* 2026, DOI 10.1016/j.arr.2026.103349): 노화가 저하시키는 4개 속성(**신경지배·대사 능력·재생 능력·근내지방**)에 모든 치료 계열을 매핑 — **동화 약제는 어느 축도 건드리지 못하고**, 질 축을 건드리는 계열도 하나씩만 건드림. 신경지배 갭의 두 반증: **가용성 ActRIIB의 탈신경 근육 보호 실패**, **follistatin 과발현의 운동단위 소실·NMJ 전달 회복 실패**(운동 단독 대비). 임상 실패의 세 설명(노출 오측정=DXA lean mass는 근육이 아님 / 결과 오측정=보행속도·SPPB의 MDC가 자체 임상 유의 기준 초과 / 진짜 탈동조 생물학)과 **질량 매칭 시험 설계** 제안, 15-PGDH 억제 평가. ⚠️ **ActRII 차단 전략에 대한 직접 반론 근거**

@@ -60,6 +60,19 @@
 
 > **한계**: narrative review로 체계적 문헌 선정·비뚤림 평가 절차가 없어, 개별 주장의 근거 강도는 원 출처로 되짚어야 한다. 「생균 대비 기술적 제약 완화」라는 전제 자체도 **불활성화 조건이 표준화되지 않은 상태에서는 제품 간 일반화가 어렵다**는 점(Anjum & Ouwehand 2026)이 그대로 적용된다.
 
+### 식품 유래 포스트바이오틱의 근거 지형과 규제 공백 (Asefa 2027, 원문 확인)
+
+위 Asefa 2026(*Journal of Functional Foods*)과 **동일 저자의 후속 단독저자 서술적 종설**로, 같은 대상을 **「근거가 실제로 어디까지 와 있는가」** 와 **규제 경로** 축에서 다시 정리한다 (Asefa, 2027, *Food Frontiers* 1, DOI 10.1002/fft2.70394, [[Jay's Knowledge Base/raw/689-asefa-2027-food-derived-postbiotics-and-gut-microbiome\|raw/689-asefa-2027-food-derived-postbiotics-and-gut-microbiome]]). PubMed·Scopus·Web of Science·ClinicalTrials.gov에서 2014~2026년 10월 영어 문헌을 검색했다.
+
+- **⚠️ 근거를 실험 규모로 읽으라는 원칙**: 저자는 기전 근거가 **in vitro·동물 연구에 압도적으로 편중**되어 있고, **인체 근거는 위장관 종결점에 집중**되어 있으며 **대사·면역·심혈관·신경 종결점에서는 현저히 얇다**고 반복 명시한다. 인과 추론의 강도도 종결점별로 달라, **설사·변비의 배변 지표 개선은 일관된 RCT 근거**가 있으나 대사·심혈관은 대체로 **대리지표(혈압·지질)** 수준이고 장-뇌 축은 대부분 전임상이다
+- **인체 근거 예시**: 만성 설사 성인 **69명** 무작위 이중맹검 위약대조 교차시험에서 배변 빈도·형태 개선(Probio-Eco); 5세 미만 소아 **RCT 7편** 체계적 고찰에서 열처리·열불활성화 제제의 이점 보고; 영아용 조제식 포스트바이오틱은 **RCT 9편·n=2,065** 메타분석에서 안전성·분변 지표 평가. 대사 영역은 *L. rhamnosus* DV 유래 세포용해물·DNA 단편 제제(Del-Immune V)를 표준치료 보조로 쓴 DELI Diab RCT가 **진행 중**
+- **🔴 규제 공백 (사업상 가장 중요)**: **EFSA도 FDA도 포스트바이오틱 전용 규제 범주를 두고 있지 않다.** 신청자는 기존 경로에 의존한다 — EU는 **Novel Food 규정 (EU) 2015/2283**(1997년 5월 이전 유의미한 섭취 이력이 없는 경우) 또는 기술적 기능 목적이면 **식품첨가물 규정 (EC) No 1333/2008**, 미국은 **GRAS 통지 또는 식품첨가물**로 사안별 심사, 일본은 **기능성 표시식품(FFC)** 제도로 사전 승인 없이 과학적 근거 신고. **Codex는 아직 포스트바이오틱 표준을 제정하지 않았다**(CCNFSDU에서 논의만 진행). 저자는 이 규제 모호성과 시장의 용어 혼용이 **산업적 스케일업과 소비자 신뢰의 장벽**으로 반복 지적돼 왔다고 정리
+- **번역 병목 5가지**: ① 명명법·특성분석 프로토콜 미표준화, ② **발효 기질·균주·불활성화 방법(열·고압·초음파·방사선)의 이질성으로 같은 「포스트바이오틱」 표기가 조성·생리활성에서 크게 다를 수 있음**, ③ 충분한 검정력·장기 RCT 부족, ④ **EPS·생리활성 펩타이드의 구조–기능 관계가 SCFA에 비해 훨씬 덜 규명**, ⑤ 생체이용률 데이터가 대부분 **in vitro 소화 모델** 기반이고 인체 약동학 연구가 아님
+- **ISAPP 경계 재확인**: 정제 SCFA·박테리오신·비타민을 포스트바이오틱으로 부르는 관행은 ISAPP 합의와 충돌하며, 본 종설은 **비활성 균체 또는 그 구조 성분을 포함하는 제제**에만 용어를 쓴다. 「paraprobiotic」은 원 저자가 그렇게 쓴 경우에만 유지
+- **⚠️ 자기 명시 한계**: 체계적 고찰·메타분석으로 설계되지 않아 **비뚤림 평가와 정량 통합을 수행하지 않았다**. 임상 근거 기반이 작고 이질적이며, 일부는 **등록부 기록으로만 확인**된다. 「식품 유래」 범위와 실제 임상 근거가 완전히 일치하지 않아, 발효식품에서 직접 회수한 것이 아니라 **식품 유래 미생물을 산업 발효한 제제**도 포함했다고 밝힌다. 자금 없음, COI 없음
+
+> 💡 **헬스바이옴 관점 (본 문서의 해석)**: ① **규제 경로가 「전용 범주 없음 → 기존 Novel Food/GRAS 활용」으로 명문화**된 점은 HB05P의 NDI→IND 경로 설계와 직접 맞물린다. 포스트바이오틱이라는 범주명이 규제상 지위를 만들어 주지 않으므로, 제출 전략은 **범주 주장이 아니라 사안별 안전성·특성분석 데이터**로 서야 한다 (cf. [[Jay's Knowledge Base/wiki/lbp-regulatory-cmc\|lbp-regulatory-cmc]]). ② 「불활성화 조건 이질성」은 [[Jay's Knowledge Base/wiki/probiotics-prebiotics-postbiotics#합의된 정의의 부재와 보고 관행의 편차 — 표준화 권고 (Anjum & Ouwehand 2026)\|Anjum & Ouwehand 2026]]의 70~140°C·4초~10시간 편차와 **같은 병목을 독립적으로 재확인**한 것으로, 자사 공정 조건의 명시와 QC 규격화가 경쟁 우위가 될 수 있다. ③ 인체 근거가 **위장관 종결점에 집중**되어 있다는 진단은, 대사·면역 적응증을 노리는 파이프라인이 **근거 공백 구간에 진입**한다는 뜻이다 — 선점 기회와 입증 부담이 동시에 크다.
+
 ### ISAPP 정의의 범위와 의미
 
 ISAPP 합의 정의("숙주에 건강 이점을 부여하는 비활성 미생물 및/또는 그 구성 성분의 제제")는 출발 미생물의 분류나 비활성화 방법을 특정하지 않아, 살균(pasteurized) 균체부터 세포 분획·대사산물 제제까지를 폭넓게 포괄한다. 다만 **정제 단일 대사산물(예: 순수 분리 SCFA)이나 백신·필터 멸균 배양액 등 일부는 정의에서 제외**되며, 의약품 영역에서 postbiotic 용어를 사용할 때는 과학·규제·마케팅 측면의 해석 차이를 명확히 구분해야 한다는 점이 강조된다 ([[Jay's Knowledge Base/raw/35-vinderola-2023-postbiotics-in-the-medical-field-under-the-pe\|Vinderola 2023, *Front. Pharmacol.*]]). 식품·제약 산업 관점의 종설에서는 포스트바이오틱이 혐기 발효 중 생성되는 저분자 가용성 화합물(SCFA, 박테리오신, 효소, 세포벽 성분 등)로 정의되며, 기능성 식품·의약품 양 축에서의 응용 동향이 정리된다 ([[Jay's Knowledge Base/raw/97-thorakkattu-2022-postbiotics-current-trends-in-food-and-phar\|Thorakkattu 2022, *Foods*]]).
@@ -142,3 +155,6 @@ ISAPP 합의 정의("숙주에 건강 이점을 부여하는 비활성 미생물
 **추가 출처 (2026-10 반영)**:
 - [[Jay's Knowledge Base/raw/636-li-2026-ultrasound-treated-akkermansia-muciniphila\|raw/636-li-2026-ultrasound-treated-akkermansia-muciniphila]] — 초음파 보조 열불활성화(U300W) *A. muciniphila* 포스트바이오틱의 차별적 대사체 조성 + 부티릴화 전분 코팅 대장 표적 펠릿의 시간·용량 의존적 인체 분변 미생물 조절 (in vitro, *Food Bioscience* 2026)
 - [[Jay's Knowledge Base/raw/634-scudino-2026-chocolate-dairy-dessert-as-a-robust-carrier-for-the\|raw/634-scudino-2026-chocolate-dairy-dessert-as-a-robust-carrier-for-the]] — 초콜릿 유제품 디저트를 *A. muciniphila* 생균 운반체로 활용: 호기 냉장 28일 생존·모사 위장관 감소 0.9~1.5 log·in vitro 생리활성 (*Food Bioscience* 2026)
+
+**추가 출처 (2026-12 반영)**:
+- [[Jay's Knowledge Base/raw/689-asefa-2027-food-derived-postbiotics-and-gut-microbiome\|raw/689-asefa-2027-food-derived-postbiotics-and-gut-microbiome]] — **식품 유래 포스트바이오틱 기전·임상 근거·규제 종합** 단독저자 서술적 종설 (Asefa, *Food Frontiers* 2027, 1, DOI 10.1002/fft2.70394, **원문 확인**; raw/624 Asefa 2026과 동일 저자 후속작). 기전은 **GPCR(FFA2/GPR43·FFA3/GPR41·GPR109A)·HDAC 억제·NF-κB 조절·장벽 강화(occludin·ZO-1·뮤신)**; 근거는 **in vitro·동물 편중**, 인체 근거는 **위장관 종결점 집중**(만성 설사 69명 교차 RCT, 5세 미만 RCT 7편 고찰, 영아 조제식 RCT 9편·n=2,065 메타분석)이고 **대사·면역·심혈관·신경은 얇음**. 🔴 **EFSA·FDA 모두 포스트바이오틱 전용 규제 범주 없음** — EU Novel Food (EU) 2015/2283 또는 첨가물 (EC) 1333/2008, 미국 GRAS·첨가물 사안별, 일본 FFC 신고제, **Codex 표준 미제정**. 병목은 명명법·불활성화 조건 이질성·장기 RCT 부족·EPS/펩타이드 구조–기능 미규명·생체이용률 in vitro 의존. **정제 대사산물은 ISAPP 정의상 포스트바이오틱 아님** 재확인. ⚠️ 체계적 고찰 아님(비뚤림 평가·정량 통합 없음), 일부 근거는 등록부 기록만. 자금 없음, COI 없음
