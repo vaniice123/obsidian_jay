@@ -129,6 +129,12 @@ UC는 단순 소화기 질환이 아니라 **인지장애 등 전신 동반증�
 
 ---
 
+## 적응증 확장 — 피부 염증(여드름): AKK 세포외소포의 염증·피지 이중 표적 (Zhang 2027)
+
+*A. muciniphila* 유래 EV(AKK-EV)가 *C. acnes* 유도 여드름 마우스 모델과 인간 피지세포(SZ95)에서 **염증(miR-21-5p → TLR4 → NF-κB)과 피지생성(PI3K/AKT/SREBP1)을 동시에** 억제했다 (Zhang et al., 2027, *Int. Immunopharmacol.* 193:117837, DOI 10.1016/j.intimp.2026.117837, [[Jay's Knowledge Base/raw/705-zhang-2027-probiotic-extracellular-vesicles-from-akkermansia\|raw/705-zhang-2027-probiotic-extracellular-vesicles-from-akkermansia]], 원문 확인). **miR-21-5p는 위 Ji 2026의 engineered BEV 골다공증 연구와 같은 분자**로, AKK EV의 공통 effector 가설을 시사한다(본 문서의 추론). ⚠️ **피하주사·마우스 귀 모델**이며 생균·살균 전균체와의 비교군이 없어 EV 분획 고유의 이점은 미확인. 상세·수치는 [[Jay's Knowledge Base/wiki/gut-skin-axis\|gut-skin-axis]] 참조.
+
+---
+
 ## 공학적 응용 — Engineered *A. muciniphila*
 
 유전체 시퀀싱·편집 기술의 발전으로 *A. muciniphila*를 **치료 유전자/단백질을 탑재한 engineered NGP**로 개량하는 접근이 검토되고 있다 (Zou & Chen, 2020, *Exp. Ther. Med.*, 종설, [[Jay's Knowledge Base/raw/146-zou-2020-engineered-akkermansia-muciniphila-a-promising-agen\|raw/146-zou-2020-engineered-akkermansia-muciniphila-a-promising-agen]]). 장벽 기능 강화·대사 조절이라는 *A. muciniphila* 고유 효능 위에 추가 치료 모듈을 얹는 전략으로, 앞서의 [[Jay's Knowledge Base/wiki/akkermansia-indications-applications#응용 — 경구 드러그 캐리어 플랫폼 (Living Co-therapy)\|drug-loaded vehicle 플랫폼]]과 함께 "active ingredient → 정제 effector → engineered/적재 균체"로 응용 모델이 확장되는 흐름의 일부 (단, 유전자변형 LBP의 규제 장벽은 별도 — [[Jay's Knowledge Base/wiki/lbp-regulatory-cmc\|lbp-regulatory-cmc]] 참조).

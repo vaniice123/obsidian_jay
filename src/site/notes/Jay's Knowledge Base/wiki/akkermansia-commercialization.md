@@ -29,6 +29,21 @@ EFSA NDA Panel은 살균 *A. muciniphila* novel food의 사용 범위를 식이�
 
 근거 용량 산출은 2021년 panel의 4.8 × 10⁸ cells/kg/day 안전기준에 청소년 체중을 적용. 청소년 비만·대사 건강·근육 발달 분야로의 시장 확장 신호. 한국 식약처·일본 FFC 등 타 규제기관에도 참조 데이터로 활용 가능 ([[Jay's Knowledge Base/wiki/lbp-regulatory-cmc\|lbp-regulatory-cmc]] 참조).
 
+#### ⚑ EU 2026/391: 연령대별 1일 최대 사용량 명문화 (2026)
+
+EFSA 2021(성인)·2025(12세 이상 청소년 확장)에 이어, **EU 집행규정(Implementing Regulation (EU) 2026/391)** 이 지정된 살균 *A. muciniphila* novel food의 식이보충제 및 특수의료용도식품(FSMP) 사용을 갱신하며 **연령대별 1일 최대량**을 명시했다.
+
+| 연령 | 1일 최대량 (cells) |
+|------|------------------|
+| 12~14세 미만 | **2.1 × 10¹⁰** |
+| 14~18세 미만 | **3.0 × 10¹⁰** |
+| 성인 | **3.4 × 10¹⁰** |
+
+- **12세 미만 아동과 임신·수유부는 제외**되며, 연령에 맞는 **표시(labeling) 요건**이 부과된다.
+- ⚠️ **출처·확인 범위**: 규정 원문을 vault에서 확인하지 못했고, 위 수치는 **Cheng 2026 종설이 인용한 내용**이다 ([[Jay's Knowledge Base/raw/701-cheng-2026-akkermansia-muciniphila-in-the-gutexercise-axis-human\|raw/701-cheng-2026-akkermansia-muciniphila-in-the-gutexercise-axis-human]], *Front. Microbiol.*, 원문 확인). 규제 인용이 필요한 문서에는 **EUR-Lex 원문 대조 후** 사용할 것.
+- **해석상 주의(해당 종설의 명시)**: 이 수치는 **규제 상한이지 효능 용량이 아니며**, 특정 살균 제제에 대한 novel food 승인은 **생균·정제 단백질(Amuc_1100)·세포외소포의 호환 사용을 허가하지 않는다.**
+- 💡 **헬스바이옴 관점 (본 문서의 해석)**: ① Mount 2026·Suenaert 2026이 사용한 **3×10¹⁰ cells/일은 EU 성인 상한 3.4×10¹⁰ 바로 아래**다 — 유럽 시장에서 **용량을 올려 효능을 키우는 경로는 사실상 막혀 있고**, 차별화는 균주·제형·병용 설계에서 나와야 한다. ② 자사 HB05P 인체시험 용량 **1.0×10¹⁰ cells/일**(Kang 2024)은 상한의 약 30% 수준으로 **증량 여지가 남아 있다**(단 증량이 효능 개선으로 이어진다는 근거는 현재 없음 — 추정). ③ **청소년 구간이 별도 상한으로 분리**된 것은 청소년 비만·근육 발달 적응증 진입 시 **연령별 용량 설계가 규제 요건**이 됨을 뜻한다 (cf. [[Jay's Knowledge Base/wiki/lbp-regulatory-cmc\|lbp-regulatory-cmc]]).
+
 #### 기능성 식품 매트릭스 응용 — 당뇨 관리 초콜릿 (Kistaubayeva 2026)
 
 살균 *A. muciniphila*를 **폴리페놀이 풍부한 초콜릿 매트릭스**에 배합한 기능성 식품 프로토타입이 제2형 당뇨(T2DM) 모델에서 평가됨 ([[Jay's Knowledge Base/raw/587-kistaubayeva-2026-pasteurized-akkermansia-muciniphilaenriched-functional\|raw/587-kistaubayeva-2026-pasteurized-akkermansia-muciniphilaenriched-functional]], *ES Food & Agroforestry* 2026). in vitro(Caco-2 모델)에서 살균형은 생균 대비 **세포독성 없이 상피 장벽 무결성 보존 + 탄수화물 분해효소(α-amylase·α-glucosidase) 억제 강화**를 보였고, HFD/STZ 유도 T2DM 랫트에서 초콜릿 배합 보충이 **공복혈당·인슐린 감수성·지질 프로파일·간효소·산화스트레스 지표**를 개선. → 살균 *A. muciniphila*가 정제 캡슐을 넘어 **일반 식품 포맷(건기식·기능성 식품)으로 제형화**될 수 있음을 보여주는 사례로, 서플리먼트 시장의 제형 다변화·식품화 신호 (cf. [[Jay's Knowledge Base/wiki/akkermansia-clinical-evidence\|대사 효능]], [[Jay's Knowledge Base/wiki/probiotics-prebiotics-postbiotics\|probiotics-prebiotics-postbiotics]]).
